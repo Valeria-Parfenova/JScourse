@@ -1,23 +1,8 @@
-const pet = {
-  name: "Lessi",
-  age: 8,
+const myCity = {
+  city: "My city",
+  greeting() {
+    // вместо greeting: function() {...}
+    console.log("Greetings!");
+  },
 };
-console.table(pet);
-
-pet.breed = "labrador";
-delete pet.age;
-pet.name = "Bella";
-console.dir(pet);
-
-let number = 1;
-number = 9;
-const parametr = "age";
-console.log(number, parametr);
-
-const name = "lora";
-const age = 3;
-const dog = {
-  name,
-  age,
-};
-console.log(dog);
+myCity.greeting(); // вызов метода

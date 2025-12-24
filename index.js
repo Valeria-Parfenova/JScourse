@@ -1,10 +1,23 @@
-const city = {
-  name: "My city",
-  population: 8000000,
+const pet = {
+  name: "Lessi",
+  age: 8,
 };
+console.table(pet);
 
-city.name = "Dzerzhinsk";
-city.country = "RUSSIA";
-delete city.population;
+pet.breed = "labrador";
+delete pet.age;
+pet.name = "Bella";
+console.dir(pet);
 
-console.log(city);
+let number = 1;
+number = 9;
+const parametr = "age";
+console.log(number, parametr);
+
+const name = "lora";
+const age = 3;
+const dog = {
+  name,
+  age,
+};
+console.log(dog);
